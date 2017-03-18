@@ -1,5 +1,5 @@
 # Separate task
--class diagram 
--Sequence diagram
--Use case diagram
--Activity diagram
+-class diagram     green
+-Sequence diagram  earth
+-Use case diagram  bond
+-Activity diagram  earth
