@@ -1,3 +1,4 @@
 - Brainstorm with the group members
 - Summary the topic
-- Start create use case diagram
+- Start to create use case diagram
+- Start to create Class Diagram
