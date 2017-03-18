@@ -1,0 +1,3 @@
+- Brainstorm with the group members
+- Summary the topic
+- Start create use case diagram
