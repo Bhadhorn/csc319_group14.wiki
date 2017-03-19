@@ -14,6 +14,7 @@ Weekly Backlog Report
 ![](https://drive.google.com/open?id=0ByJDTUAmwli4ZDNuaUc5YTNfUzg)
 
 
+
 All diagrams are in all_diagram branch
 
 The responsibilities
