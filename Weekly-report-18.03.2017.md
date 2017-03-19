@@ -14,7 +14,7 @@ Weekly Backlog Report
 
 ![](https://scontent.fbkk2-4.fna.fbcdn.net/v/t31.0-8/s960x960/17310211_1492848007395128_2317484824427708505_o.jpg?oh=f98b6d366480f38b1ae48cc6fac87f47&oe=59655EC3)
 
-
+- Sequence Diagram are doing
 
 All diagrams are in "all_diagram" branch
 
