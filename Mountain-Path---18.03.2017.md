@@ -7,6 +7,6 @@ Weekly Backlog Report
 - Start to create Sequence Diagram
 
 The responsibilities
-Sequence Diagram    : Bhadhorn Sooksiri
-Use case Diagram    : Saran Phonpermpoontawee
-Class Diagram       : Saowalak Prombunkaew 
+- Sequence Diagram    : Bhadhorn Sooksiri
+- Use case Diagram    : Saran Phonpermpoontawee
+- Class Diagram       : Saowalak Prombunkaew 
