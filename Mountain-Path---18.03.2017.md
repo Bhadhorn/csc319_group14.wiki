@@ -11,6 +11,7 @@ Weekly Backlog Report
 - Start to create Class Diagram(not finish)
 ![](https://scontent.fbkk13-1.fna.fbcdn.net/v/t31.0-8/17358546_1494874400564304_8352713955711580077_o.jpg?oh=f8d4abc5a5e75e17dee82209f24eb02c&oe=5959DCE5)
 - Finish Activity Diagram
+![](https://drive.google.com/open?id=0ByJDTUAmwli4ZDNuaUc5YTNfUzg)
 
 
 All diagrams are in all_diagram branch
