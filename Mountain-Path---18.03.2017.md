@@ -11,6 +11,7 @@ Weekly Backlog Report
 - Start to create Class Diagram(not finish)
 ![](https://scontent.fbkk13-1.fna.fbcdn.net/v/t31.0-8/17358546_1494874400564304_8352713955711580077_o.jpg?oh=f8d4abc5a5e75e17dee82209f24eb02c&oe=5959DCE5)
 - Finish Activity Diagram
+
 ![](https://scontent.fbkk2-4.fna.fbcdn.net/v/t31.0-8/s960x960/17310211_1492848007395128_2317484824427708505_o.jpg?oh=f98b6d366480f38b1ae48cc6fac87f47&oe=59655EC3)
 
 
