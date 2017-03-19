@@ -16,7 +16,7 @@ Weekly Backlog Report
 
 
 
-All diagrams are in all_diagram branch
+All diagrams are in "all_diagram" branch
 
 The responsibilities
 - Sequence, Activity Diagram    : Bhadhorn Sooksiri
