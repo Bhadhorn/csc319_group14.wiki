@@ -7,7 +7,7 @@ Weekly Backlog Report
 - Start to create Sequence diagram
 - Start to create Class diagram
 - Finish Use case Diagram
-![](https://scontent.fbkk13-1.fna.fbcdn.net/v/t35.0-12/17380159_1848834991999949_675256883_o.png?oh=30c3be1aa03bc3bf612cee6500b6e805&oe=58D07023)
+![]https://scontent.fbkk13-1.fna.fbcdn.net/v/t1.0-9/17425873_1494293140583948_2718005406638227476_n.jpg?_nc_eui2=v1%3AAeFjD7apLoiEdwYiKieNc4toGsfz0-lR6HakElXhIw-G0x_2cokIOHnaj4foFEUBHpzaFZagIgy-nBvToVO3Tv5pcZUO6YbSdHW3kHE6OlwgxQ&oh=2c31798e4ab9026e1cfbab08e0ea7d7b&oe=596A0586)
 - Start to create Class Diagram(not finish)
 ![](https://scontent.fbkk13-1.fna.fbcdn.net/v/t35.0-12/17431826_1495148637203547_1375868438_o.png?oh=56b4ea48fb6ea0f03f64ef0c1e465936&oe=58D0A092)
 - Finish Activity Diagram
