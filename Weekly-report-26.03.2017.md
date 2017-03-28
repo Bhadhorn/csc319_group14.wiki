@@ -6,12 +6,12 @@ meeting 18/3/2017
 - separate tasks to CSC105 students
  
  seemook 
-         MapDataDrawer(String filename, int rows, int cols) 
-         int findMin() 
-         int findMax()
-         void drawMap(Graphics g)  
+        - MapDataDrawer(String filename, int rows, int cols) 
+        - int findMin() 
+        - int findMax()
+        - void drawMap(Graphics g)  
  
  pon      
-         int indexOfMinRow(int col)    
-         int drawLowestElevPath(Graphics g, int row)     
-         int indexOfLowestElevPath(Graphics g) 
+        - int indexOfMinRow(int col)    
+        - int drawLowestElevPath(Graphics g, int row)     
+        - int indexOfLowestElevPath(Graphics g) 
