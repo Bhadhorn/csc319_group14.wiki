@@ -1,3 +1,3 @@
--learn how to import text from .dat file
--learn about drawingPanel class java that is a new stuff for us.
+-learn how to import text from .dat file  
+-learn about drawingPanel class java that is a new stuff for us.  
 -find the way to draw a map in java language.
