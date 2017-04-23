@@ -1,1 +1,0 @@
-![](https://scontent.fbkk8-1.fna.fbcdn.net/v/t35.0-12/17779006_1509898605728550_444438570_o.png?oh=a8fb60876f3ce3c96e92678fdbb894d1&oe=58E30EC6)
