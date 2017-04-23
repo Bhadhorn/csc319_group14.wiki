@@ -1,1 +1,3 @@
-asdf
+-implementation of MapDataDrawer(String filename, int rows, int cols) done!
+-implementation of findMin() done!
+-implementation of findMax() done!
